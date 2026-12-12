@@ -80,19 +80,19 @@ This is a known bug in **Bitwarden Desktop 2026.11.1** on Linux/Wayland. Chromiu
 
 ## Screenshots
 
-<img width="1143" height="576" alt="Screenshot From 2026-12-12 13-06-34" src="https://github.com/user-attachments/assets/b8b39bd4-d886-494d-a7b4-cb95d4a378f9" />
+<img width="1143" height="576" alt="Step 3: rpm -qi brave-origin output showing install date 10 Dec 2026" src="https://github.com/user-attachments/assets/b8b39bd4-d886-494d-a7b4-cb95d4a378f9" />
 
 
-<img width="474" height="126" alt="Screenshot From 2026-12-12 22-50-15" src="https://github.com/user-attachments/assets/b0f5978a-d855-4f44-a90d-187d0b638db0" />
+<img width="474" height="126" alt="Step 3: rpm -qa piped to grep bitwarden returns nothing, echo $? shows exit status 1" src="https://github.com/user-attachments/assets/b0f5978a-d855-4f44-a90d-187d0b638db0" />
 
 
-<img width="1380" height="230" alt="Screenshot From 2026-12-12 22-54-22" src="https://github.com/user-attachments/assets/37122bff-c69a-4e1b-b1e7-7f5e374f0b35" />
+<img width="1380" height="230" alt="Step 4: launching brave-origin with --ozone-platform=x11, showing routine Chromium log errors" src="https://github.com/user-attachments/assets/37122bff-c69a-4e1b-b1e7-7f5e374f0b35" />
 
 
-<img width="1157" height="467" alt="Screenshot From 2026-12-12 22-54-47" src="https://github.com/user-attachments/assets/cde27469-b9dc-47bd-9e25-be690fcb58d4" />
+<img width="1157" height="467" alt="Step 4: Paste option available in Brave Origin right-click menu under X11" src="https://github.com/user-attachments/assets/cde27469-b9dc-47bd-9e25-be690fcb58d4" />
 
 
-<img width="1080" height="1018" alt="Screenshot From 2026-12-12 23-03-25" src="https://github.com/user-attachments/assets/461320a4-ae61-4ca6-9f29-f41c00985b0f" />
+<img width="1080" height="1018" alt="Step 6: GNOME Software version history showing Bitwarden 2026.11.1 installed" src="https://github.com/user-attachments/assets/461320a4-ae61-4ca6-9f29-f41c00985b0f" />
 
 
 
